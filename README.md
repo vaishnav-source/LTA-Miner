@@ -1,7 +1,7 @@
 # ***The Spirits Connection: Discovering Liquor Pairing Trends***
 >Market Basket Analysis using Association Rule Mining
  
-**[🔗 Live Demo](https://lta-miner-arm-and-mba-in-ml-1.onrender.com)**
+**[Live Demo](https://lta-miner-arm-and-mba-in-ml-1.onrender.com)**
  
 | Home | Recommendations |
 | :---: | :---: |
